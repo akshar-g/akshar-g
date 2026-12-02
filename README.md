@@ -3,88 +3,65 @@
 <h1 align="center">Hi 👋, I'm Akshar Gupta</h1>
 
 <p align="center">
-  <strong><em>✏️ A sentence about you and what you do.</em></strong>
+  <strong><em>Developer and builder, creating software that solves real problems.</em></strong>
 </p>
 
 <p align="center">
-  <em>✏️ A sentence about you and what you do.</em>
-  <em>✏️ A sentence about you and what you do.</em>
+  <em>I work across languages, platforms, and tools, and pick whatever fits the problem best.</em>
+  <em>I'm always learning, always building, and always looking for the next thing worth making.</em>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- <em>✏️ A sentence about you and what you do.</em>
-- <em>✏️ A sentence about you and what you do.</em>
-- <em>✏️ A sentence about you and what you do.</em>
-- <em>✏️ A sentence about you and what you do.</em>
+- <em>🔧 I build software across desktop, web, and browser platforms.</em>
+- <em>🧭 I choose tools based on the problem, not the other way around.</em>
+- <em>📈 I learn by shipping real projects and improving them over time.</em>
+- <em>🤝 I'm open to collaboration, feedback, and open-source contributions.</em>
 
 ---
 
 ## 🧠 Featured Projects
 
-### 💳 RupeeWave — Banking Backend
+### 🖱️ PulseClick
 
-<em>✏️ Say this in your own words.</em>
+<em>A lightweight autoclicker for Windows built with Python.</em>
 
-#### Highlights
-
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- PostgreSQL + Supabase migrations
-- <em>✏️ Say this in your own words.</em>
-
-🔗 **Live:** https://rupeewave.vercel.app
-
-📂 **Repository:** https://github.com/akshar-g?tab=repositories
+📂 **Repository:** https://github.com/akshar-g/PulseClick
 
 ---
 
-### 🏍️ PillionPal — Ride-Sharing Backend
+### 👕 Sizzy
 
-<em>✏️ Say this in your own words.</em>
+<em>A local web app for finding brand-specific clothing sizes.</em>
 
-#### Highlights
+📂 **Repository:** https://github.com/akshar-g/Sizzy
 
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- PostgreSQL-powered backend
-- Structured API architecture
+---
 
-🔗 **Live:** https://pillionpal-api.onrender.com
+### 📸 PrettyShot
 
-📂 **Repository:** https://github.com/akshar-g?tab=repositories
+<em>A Chrome extension that frames screenshots, blurs sensitive info, and copies the result in one click.</em>
+
+📂 **Repository:** https://github.com/akshar-g/PrettyShot
 
 ---
 
 ## 🛠️ Tech Stack
 
+<em>What I use today, and the list keeps growing.</em>
+
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,c" />
+  <img src="https://skillicons.dev/icons?i=python,ts,html" />
 </p>
 
-### Backend
+### Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase" />
-</p>
-
-### Tools & Cloud
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,chrome,vscode" />
 </p>
 
 ---
@@ -101,17 +78,17 @@
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-handle/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
+  <a href="https://github.com/akshar-g">
+    <img src="https://skillicons.dev/icons?i=github" />
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:you@example.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
+  <a href="https://www.linkedin.com/in/akshar-g/">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
 </p>
 
 <p align="center">
-  <em>✏️ A sentence about you and what you do.</em>
+  <em>Open to conversations about software, ideas, and new projects.</em>
 </p>
 
-<p align="center"><sub>Akshar Gupta · <a href="https://www.gitskins.com/readme-generator?template=community-sri-charan-machabhakthuni-eeip">Sri Charan Machabhakthuni</a> template by <a href="https://www.gitskins.com/creators/SreeCharan153">@SreeCharan153</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=akshar-g">GitSkins</a></sub></p>
+<p align="center"><sub>Akshar Gupta · <a href="https://www.gitskins.com/readme-generator?template=community-sri-charan-machabhakthuni-eeip">Sri Charan Machabhakthuni</a> template by <a href="https://www.gitskins.com/creators/SreeCharan153">@SreeCharan153</a> · generated with
