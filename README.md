@@ -24,7 +24,7 @@
 
 ## 🧠 Featured Projects
 
-### 🖱️ PulseClick
+### 🖱️ Pulse Click
 
 <em>A lightweight autoclicker for Windows built with Python.</em>
 
@@ -40,7 +40,7 @@
 
 ---
 
-### 📸 PrettyShot
+### 📸 Pretty Shot
 
 <em>A Chrome extension that frames screenshots, blurs sensitive info, and copies the result in one click.</em>
 
