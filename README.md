@@ -48,6 +48,14 @@
 
 ---
 
+### 💸 Zero Index
+
+<em>A searchable index of 1,400+ free and open-source tools across 40+ categories with zero paywalls or upsells.</em>
+
+📂 **Repository:** https://github.com/akshar-g/zero-index
+
+---
+
 ## 🛠️ Tech Stack
 
 <em>What I use today, and the list keeps growing.</em>
